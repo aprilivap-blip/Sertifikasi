@@ -106,4 +106,4 @@ Sertifikasi/
 
 ---
 
-*Dokumentasi ini dibuat sebagai bentuk pemenuhan tugas mata kuliah Praktikum Data Terdistribusi dan bukti kegiatan pembelajaran mandiri melalui Yugabyte University.*
+*Dokumentasi ini dibuat sebagai bentuk pemenuhan tugas mata kuliah Praktikum Sistem Data Terdistribusi dan Terdesenralisasi dan bukti kegiatan pembelajaran mandiri melalui Yugabyte University.*
